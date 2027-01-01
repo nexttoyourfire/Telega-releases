@@ -54,18 +54,6 @@
 2. Установите приложение на часы первый раз (например, через ADB / Wear Installer).
 3. При первом обновлении изнутри разрешите установку из неизвестных источников для приложения — дальше все обновления скачиваются и ставятся прямо с часов.
 4. *Важно:* если менялась подпись APK, первую переустановку может потребоваться сделать с удалением старой версии.
-
----
-
-<details>
-<summary>Для разработчиков: сборка и публикация</summary>
-
-- **WatchMail:** workflow `.github/workflows/android-build.yml`, теги `watchmail-v*`, локально: `gradle :app:testDebugUnitTest :app:assembleDebug`.
-- **WatchFiles:** workflow `.github/workflows/watchfiles-build.yml`, теги `watchfiles-v*`, локально: `gradle -p WatchFileManager :app:testDebugUnitTest :app:assembleDebug`.
-- Секреты для публикации во внешний публичный репозиторий: `RELEASE_REPO` и `RELEASE_TOKEN` (адрес репозитория прошивается в `BuildConfig.UPDATE_REPO` автоматически при сборке).
-- Для обновлений поверх без потери данных задайте постоянный ключ (`DEBUG_KEYSTORE_BASE64` или `SIGNING_KEY_BASE64`, `STORE_PASSWORD`, `KEY_PASSWORD`).
-
-</details>
 <!-- watch-apps-end -->
 
 ---
