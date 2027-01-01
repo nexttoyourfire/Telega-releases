@@ -1,8 +1,3 @@
-# Telega-releases
-telegram client for wearOS
-
----
-
 <!-- watch-apps-start -->
 # Wear OS Apps — WatchMail & WatchFiles
 
